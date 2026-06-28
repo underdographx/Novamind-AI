@@ -239,7 +239,7 @@ Passionate about Artificial Intelligence, Web Development, UI/UX Design, and bui
 * GitHub: **:- https://github.com/underdographx**
 * LinkedIn: **https://www.linkedin.com/in/anuja-yadav-5392a6376/**
 * Instagram: **https://www.instagram.com/anujay_13/**
-* Email: **mailto:anujaay013@gmail.com**
+* Email: **anujaay013@gmail.com**
 
 ---
 
