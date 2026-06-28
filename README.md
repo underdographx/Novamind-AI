@@ -183,12 +183,6 @@ This approach ensures fast, predictable, and explainable responses.
 
 # 🛠Installation
 
-Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/NovaMind-AI.git
-```
-
 Navigate to the project
 
 ```bash
