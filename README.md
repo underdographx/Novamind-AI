@@ -215,7 +215,7 @@ npm run build
 
 ---
 
-# 📈 Future Improvements
+# Future Improvements
 
 * Voice Interaction
 * Multi-language Support
@@ -240,7 +240,7 @@ Passionate about Artificial Intelligence, Web Development, UI/UX Design, and bui
 
 ---
 
-### 🌐 Connect with Me
+### Connect with Me
 
 * GitHub: **:- https://github.com/underdographx**
 * LinkedIn: **https://www.linkedin.com/in/anuja-yadav-5392a6376/**
@@ -251,6 +251,5 @@ Passionate about Artificial Intelligence, Web Development, UI/UX Design, and bui
 
 If you found this project interesting, consider giving it a star!
 
-Made with passion by **Anuja Yadav**
-
+Crafted with passion by Anuja Yadav
 </p>
