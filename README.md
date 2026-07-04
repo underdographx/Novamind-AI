@@ -243,7 +243,5 @@ Passionate about Artificial Intelligence, Web Development, UI/UX Design, and bui
 
 ---
 
-If you found this project interesting, consider giving it a star!
-
 Crafted with passion by Anuja Yadav
 </p>
